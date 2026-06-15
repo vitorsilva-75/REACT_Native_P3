@@ -65,5 +65,14 @@ export const styles = StyleSheet.create({
         color: '#FF5722',
         fontSize: 16,
         fontWeight: 'bold',
+    },
+    input: {
+        height: 40,
+        borderColor: '#FF5722',
+        borderWidth: 1,
+        marginTop: 10,
+        marginBottom: 10,
+        paddingHorizontal: 10,
+        borderRadius: 5,
     }
 })
